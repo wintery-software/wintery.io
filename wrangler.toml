@@ -1,4 +1,5 @@
 name = "wintery-io"
+account_id = "1007604128ff3f3342cfc40d3baa1e30"
 compatibility_date = "2026-11-01"
 workers_dev = false
 routes = [{ pattern = "wintery.io", custom_domain = true }]
