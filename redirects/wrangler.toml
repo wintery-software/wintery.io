@@ -1,0 +1,8 @@
+name = "wintery-redirects"
+main = "index.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+routes = [
+  { pattern = "game.wintery.io", custom_domain = true },
+  { pattern = "meme.wintery.io", custom_domain = true },
+]

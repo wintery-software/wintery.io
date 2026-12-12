@@ -1,0 +1,10 @@
+name = "wintery-io"
+compatibility_date = "2026-11-01"
+workers_dev = false
+routes = [{ pattern = "wintery.io", custom_domain = true }]
+
+[build]
+command = "npm run build"
+
+[assets]
+directory = "./dist"
