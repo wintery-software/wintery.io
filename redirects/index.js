@@ -12,6 +12,7 @@ export default {
     if (!host) return new Response('Not found', { status: 404 })
     url.hostname = host
     url.protocol = 'https:'
-    return Response.redirect(url.toString(), 301)
+    // Permanent, but browsers keep it for one day only, so a change reaches them by tomorrow.
+    return new Response(null, { status: 301, headers: { location: url.toString(), 'cache-control': 'public, max-age=86400' } })
   },
 }
