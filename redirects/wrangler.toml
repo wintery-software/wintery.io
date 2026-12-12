@@ -5,4 +5,5 @@ workers_dev = false
 routes = [
   { pattern = "game.wintery.io", custom_domain = true },
   { pattern = "meme.wintery.io", custom_domain = true },
+  { pattern = "www.wintery.io", custom_domain = true },
 ]

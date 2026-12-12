@@ -1,7 +1,8 @@
-// Singular subdomains are typing shortcuts: send them to the plural site, same path and query.
+// Typing shortcuts: singular subdomains go to the plural site and www to the bare domain, same path and query.
 const TO = {
   'game.wintery.io': 'games.wintery.io',
   'meme.wintery.io': 'memes.wintery.io',
+  'www.wintery.io': 'wintery.io',
 }
 
 export default {
